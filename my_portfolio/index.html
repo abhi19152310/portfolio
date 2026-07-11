@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+             <div class="logo">
+            <h1>My Portfolio</h1>
+             </div>
+             <ul class="nav-links">
+                   <li><a href="#about">About Me</a></li>
+                   <li><a style="transition:tranform 0.2s ease" href="#my-skills">My Skills</a></li>
+                   <li><a href="#project">My Project</a></li>
+                   <li><a href="#contact">Contact</a></li>
+             </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+    <section id="about" class="hero">
+      <div class="hero-content">
+        <h2>Hello,My Name is Abhishek</h2>
+        <p>I am a Computer Science student with interests in web development, machine learning, and problem-solving. I enjoy building responsive web applications and working on real-world projects while continuously improving my technical skills.</p>
+        <div class="hero-buttons">
+            <a href="#my-skills" class="btn btn-primary">More about Me</a>
+            <a href="https://abhi19152310.github.io/-invoice-management-website/" class="btn btn-secondary" target="_blank">View My Invoice Project</a>
+        </div>
+        </div>
+    </section>
+    <section id="my-skills" class="skills">
+        <div class="heading">
+        <h3>My Skills</h3>
+        </div>
+        <div class="list">
+            <ul>
+                <li>Web Development</li>
+                <li>Machine Learning</li>
+                <li>Data Structures and Algorithm</li>
+                <li>C++</li>
+                <li>C</li>
+                <li>Python</li>
+            </ul>
+        </div>
+    </section>
+    <section id="project">
+        <div class="project">
+        <h3><a href="../invoice-app/build/index.html" target="_blank" style="color: inherit; text-decoration: none;">Invoice-Management-website</a></h3>
+        <a href="../invoice-app/build/index.html" target="_blank" class="btn btn-primary" style="margin-top: 10px; display: inline-block;">View Live Project</a>
+        </div>
+        <div class="details">
+            <div class="p1">
+          <h3>Working of the Invoice Management System </h3>
+<p>
+The Invoice Management System is a web-based application designed to simplify the process of creating, managing, and tracking invoices. 
+</p>
+</div>
+<div class="uses">
+<div class="p2">
+ <h3>User Authentication</h3>
+<p>
+The application begins with a secure login system where users authenticate using their email and password. Firebase Authentication is used to verify user credentials and manage session handling. Only authenticated users can access the dashboard and invoice-related features.
+</p>
+</div>
+
+<div class="p3">
+<h3>Dashboard Overview</h3>
+<p>
+After successful login, the user is redirected to the dashboard. The dashboard provides a summarized view of invoice-related data, including:
+
+* Total revenue generated
+* Number of invoices created
+* Monthly invoice collection statistics
+* Recent invoices list
+
+This data is fetched dynamically from Firebase Firestore and updated in real time.
+</p>
+</div>
+<div class="p4">
+ <h3>Invoice Creation</h3>
+<p>
+Users can create a new invoice by entering customer details such as name, phone number, and address. Products can be added dynamically by specifying product name, price, and quantity. The system automatically calculates the total amount for each product and the overall invoice total using client-side JavaScript logic.
+</p>
+</div>
+<div class="p5">
+<h3>Invoice Management</h3>
+<p>
+All created invoices are stored in Firebase Firestore. Users can view a list of invoices, preview individual invoices, and delete invoices when required. Any changes made are instantly reflected in the database and the user interface.
+Each invoice can be previewed in a clean and structured format. The application provides an option to generate and download the invoice as a PDF file, allowing users to print or share invoices easily.
+</p>
+</div>
+<div class="p6">
+<h3>Data Storage and Synchronization</h3>
+<p>Firebase Firestore is used as the cloud database to store invoice data securely. Since Firebase handles data synchronization, all updates such as adding, deleting, or modifying invoices are reflected in real time without the need for a separate backend server.</p>
+</div>
+</div>
+
+        </div>
+    </section>
+    </main>
+</body>
+</html>
